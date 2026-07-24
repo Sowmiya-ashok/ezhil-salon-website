@@ -97,7 +97,3 @@ Open your browser at `http://localhost:3000`.
 
 ---
 
-## 📍 Business Location Details
-- **Address**: 127, 2 Thirukazhukundram Road, Opp. TRM Mahal, Mahabalipuram, Tamil Nadu – 603104
-- **Phone**: +91 93458 61852
-- **Hours**: Monday – Sunday (10:00 AM – 9:00 PM)
